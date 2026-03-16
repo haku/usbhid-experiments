@@ -1,0 +1,851 @@
+output of hid-decode:
+
+# device 0:0
+# 0x05, 0x0c,                    // Usage Page (Consumer Devices)       0
+# 0x09, 0x01,                    // Usage (Consumer Control)            2
+# 0xa1, 0x01,                    // Collection (Application)            4
+# 0x85, 0x0c,                    //  Report ID (12)                     6
+# 0x15, 0x00,                    //  Logical Minimum (0)                8
+# 0x25, 0x01,                    //  Logical Maximum (1)                10
+# 0x75, 0x01,                    //  Report Size (1)                    12
+# 0x09, 0xe9,                    //  Usage (Volume Up)                  14
+# 0x95, 0x01,                    //  Report Count (1)                   16
+# 0x81, 0x02,                    //  Input (Data,Var,Abs)               18
+# 0x09, 0xea,                    //  Usage (Volume Down)                20
+# 0x81, 0x02,                    //  Input (Data,Var,Abs)               22
+# 0x09, 0xb5,                    //  Usage (Scan Next Track)            24
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               26
+# 0x75, 0x05,                    //  Report Size (5)                    28
+# 0x81, 0x01,                    //  Input (Cnst,Arr,Abs)               30
+# 0xc0,                          // End Collection                      32
+
+# 0x06, 0x99, 0xff,              // Usage Page (Vendor Usage Page 0xff99) 33
+# 0x09, 0x01,                    // Usage (Vendor Usage 0x01)           36
+# 0xa1, 0x01,                    // Collection (Application)            38
+# 0x85, 0x9b,                    //  Report ID (155)                    40
+# 0x75, 0x01,                    //  Report Size (1)                    42
+# 0x09, 0x04,                    //  Usage (Vendor Usage 0x04)          44
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               46
+# 0x75, 0x07,                    //  Report Size (7)                    48
+# 0x81, 0x01,                    //  Input (Cnst,Arr,Abs)               50
+# 0x85, 0x9a,                    //  Report ID (154)                    52
+# 0x15, 0x80,                    //  Logical Minimum (-128)             54
+# 0x25, 0x7f,                    //  Logical Maximum (127)              56
+# 0x75, 0x08,                    //  Report Size (8)                    58
+# 0x09, 0x03,                    //  Usage (Vendor Usage 0x03)          60
+# 0x95, 0x3e,                    //  Report Count (62)                  62
+# 0xb1, 0x22,                    //  Feature (Data,Var,Abs,NoPref)      64
+# 0xc0,                          // End Collection                      66
+
+# 0x05, 0x0b,                    // Usage Page (Telephony Devices)      67
+# 0x09, 0x01,                    // Usage (Phone)                       69
+# 0xa1, 0x01,                    // Collection (Application)            71
+# 0x85, 0x0b,                    //  Report ID (11)                     73
+# 0x15, 0x00,                    //  Logical Minimum (0)                75
+# 0x25, 0x01,                    //  Logical Maximum (1)                77
+# 0x75, 0x01,                    //  Report Size (1)                    79
+# 0x09, 0x20,                    //  Usage (Hook Switch)                81
+# 0x95, 0x01,                    //  Report Count (1)                   83
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        85
+# 0x09, 0x21,                    //  Usage (Flash)                      87
+# 0x81, 0x02,                    //  Input (Data,Var,Abs)               89
+# 0x09, 0x2f,                    //  Usage (Phone Mute)                 91
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               93
+# 0x05, 0x09,                    //  Usage Page (Button)                95
+# 0x09, 0x01,                    //  Usage (Vendor Usage 0x01)          97
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               99
+# 0x09, 0x07,                    //  Usage (Vendor Usage 0x07)          101
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               103
+# 0x75, 0x03,                    //  Report Size (3)                    105
+# 0x81, 0x01,                    //  Input (Cnst,Arr,Abs)               107
+# 0x05, 0x08,                    //  Usage Page (LEDs)                  109
+# 0x85, 0x09,                    //  Report ID (9)                      111
+# 0x75, 0x01,                    //  Report Size (1)                    113
+# 0x09, 0x09,                    //  Usage (Mute)                       115
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       117
+# 0x75, 0x07,                    //  Report Size (7)                    119
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              121
+# 0x85, 0x17,                    //  Report ID (23)                     123
+# 0x75, 0x01,                    //  Report Size (1)                    125
+# 0x09, 0x17,                    //  Usage (Off-Hook)                   127
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       129
+# 0x75, 0x07,                    //  Report Size (7)                    131
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              133
+# 0x85, 0x18,                    //  Report ID (24)                     135
+# 0x75, 0x01,                    //  Report Size (1)                    137
+# 0x09, 0x18,                    //  Usage (Ring)                       139
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       141
+# 0x75, 0x07,                    //  Report Size (7)                    143
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              145
+# 0x85, 0x1e,                    //  Report ID (30)                     147
+# 0x75, 0x01,                    //  Report Size (1)                    149
+# 0x09, 0x1e,                    //  Usage (Speaker)                    151
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       153
+# 0x75, 0x07,                    //  Report Size (7)                    155
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              157
+# 0x85, 0x20,                    //  Report ID (32)                     159
+# 0x75, 0x01,                    //  Report Size (1)                    161
+# 0x09, 0x20,                    //  Usage (Hold)                       163
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       165
+# 0x75, 0x07,                    //  Report Size (7)                    167
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              169
+# 0x85, 0x2a,                    //  Report ID (42)                     171
+# 0x75, 0x01,                    //  Report Size (1)                    173
+# 0x09, 0x2a,                    //  Usage (On-Line)                    175
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       177
+# 0x75, 0x07,                    //  Report Size (7)                    179
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              181
+# 0xc0,                          // End Collection                      183
+# 0x06, 0xa2, 0xff,              // Usage Page (Vendor Usage Page 0xffa2) 184
+# 0x09, 0x03,                    // Usage (Vendor Usage 0x03)           187
+# 0xa1, 0x01,                    // Collection (Application)            189
+# 0x85, 0x03,                    //  Report ID (3)                      191
+# 0x15, 0x80,                    //  Logical Minimum (-128)             193
+# 0x25, 0x7f,                    //  Logical Maximum (127)              195
+# 0x75, 0x08,                    //  Report Size (8)                    197
+# 0x09, 0x30,                    //  Usage (Vendor Usage 0x30)          199
+# 0x95, 0x3e,                    //  Report Count (62)                  201
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        203
+# 0x85, 0x05,                    //  Report ID (5)                      205
+# 0x15, 0x00,                    //  Logical Minimum (0)                207
+# 0x25, 0x01,                    //  Logical Maximum (1)                209
+# 0x75, 0x01,                    //  Report Size (1)                    211
+# 0x09, 0x88,                    //  Usage (Vendor Usage 0x88)          213
+# 0x95, 0x01,                    //  Report Count (1)                   215
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   217
+# 0x75, 0x07,                    //  Report Size (7)                    219
+# 0x81, 0x01,                    //  Input (Cnst,Arr,Abs)               221
+# 0x85, 0xfe,                    //  Report ID (254)                    223
+# 0x17, 0x00, 0x00, 0x00, 0x80,  //  Logical Minimum (-2147483648)      225
+# 0x27, 0xff, 0xff, 0xff, 0x7f,  //  Logical Maximum (2147483647)       230
+# 0x75, 0x20,                    //  Report Size (32)                   235
+# 0x09, 0xf3,                    //  Usage (Vendor Usage 0xf3)          237
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        239
+# 0x85, 0xde,                    //  Report ID (222)                    241
+# 0x15, 0x80,                    //  Logical Minimum (-128)             243
+# 0x25, 0x7f,                    //  Logical Maximum (127)              245
+# 0x75, 0x08,                    //  Report Size (8)                    247
+# 0x09, 0xbe,                    //  Usage (Vendor Usage 0xbe)          249
+# 0x95, 0x3e,                    //  Report Count (62)                  251
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        253
+# 0x85, 0xfd,                    //  Report ID (253)                    255
+# 0x09, 0xfe,                    //  Usage (Vendor Usage 0xfe)          257
+# 0x95, 0x01,                    //  Report Count (1)                   259
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  261
+# 0x85, 0x02,                    //  Report ID (2)                      263
+# 0x15, 0x00,                    //  Logical Minimum (0)                265
+# 0x25, 0x01,                    //  Logical Maximum (1)                267
+# 0x75, 0x01,                    //  Report Size (1)                    269
+# 0x09, 0x8f,                    //  Usage (Vendor Usage 0x8f)          271
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   273
+# 0x09, 0xa5,                    //  Usage (Vendor Usage 0xa5)          275
+# 0x81, 0xa2,                    //  Input (Data,Var,Abs,NoPref,Vol)    277
+# 0x09, 0xe9,                    //  Usage (Vendor Usage 0xe9)          279
+# 0x81, 0xa2,                    //  Input (Data,Var,Abs,NoPref,Vol)    281
+# 0x09, 0xea,                    //  Usage (Vendor Usage 0xea)          283
+# 0x81, 0xa2,                    //  Input (Data,Var,Abs,NoPref,Vol)    285
+# 0x09, 0xeb,                    //  Usage (Vendor Usage 0xeb)          287
+# 0x81, 0xa2,                    //  Input (Data,Var,Abs,NoPref,Vol)    289
+# 0x09, 0xe2,                    //  Usage (Vendor Usage 0xe2)          291
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   293
+# 0x09, 0xe0,                    //  Usage (Vendor Usage 0xe0)          295
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   297
+# 0x09, 0xa2,                    //  Usage (Vendor Usage 0xa2)          299
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   301
+# 0x09, 0xd0,                    //  Usage (Vendor Usage 0xd0)          303
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   305
+# 0x09, 0x60,                    //  Usage (Vendor Usage 0x60)          307
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               309
+# 0x09, 0x61,                    //  Usage (Vendor Usage 0x61)          311
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               313
+# 0x09, 0x6a,                    //  Usage (Vendor Usage 0x6a)          315
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               317
+# 0x09, 0xb1,                    //  Usage (Vendor Usage 0xb1)          319
+# 0x81, 0x02,                    //  Input (Data,Var,Abs)               321
+# 0x09, 0xb2,                    //  Usage (Vendor Usage 0xb2)          323
+# 0x81, 0x02,                    //  Input (Data,Var,Abs)               325
+# 0x09, 0xb3,                    //  Usage (Vendor Usage 0xb3)          327
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               329
+# 0x09, 0xb7,                    //  Usage (Vendor Usage 0xb7)          331
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               333
+# 0x09, 0xd1,                    //  Usage (Vendor Usage 0xd1)          335
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        337
+# 0x09, 0xd9,                    //  Usage (Vendor Usage 0xd9)          339
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        341
+# 0x09, 0x22,                    //  Usage (Vendor Usage 0x22)          343
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   345
+# 0x09, 0x24,                    //  Usage (Vendor Usage 0x24)          347
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   349
+# 0x09, 0x26,                    //  Usage (Vendor Usage 0x26)          351
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   353
+# 0x09, 0x7f,                    //  Usage (Vendor Usage 0x7f)          355
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   357
+# 0x09, 0x9c,                    //  Usage (Vendor Usage 0x9c)          359
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   361
+# 0x09, 0xf2,                    //  Usage (Vendor Usage 0xf2)          363
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   365
+# 0x09, 0xb5,                    //  Usage (Vendor Usage 0xb5)          367
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               369
+# 0x09, 0xee,                    //  Usage (Vendor Usage 0xee)          371
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   373
+# 0x09, 0x67,                    //  Usage (Vendor Usage 0x67)          375
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               377
+# 0x09, 0x70,                    //  Usage (Vendor Usage 0x70)          379
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               381
+# 0x09, 0x72,                    //  Usage (Vendor Usage 0x72)          383
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               385
+# 0x09, 0x6f,                    //  Usage (Vendor Usage 0x6f)          387
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               389
+# 0x09, 0xb6,                    //  Usage (Vendor Usage 0xb6)          391
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               393
+# 0x09, 0x8a,                    //  Usage (Vendor Usage 0x8a)          395
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   397
+# 0x09, 0x80,                    //  Usage (Vendor Usage 0x80)          399
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   401
+# 0x09, 0x81,                    //  Usage (Vendor Usage 0x81)          403
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   405
+# 0x09, 0x77,                    //  Usage (Vendor Usage 0x77)          407
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   409
+# 0x09, 0xc3,                    //  Usage (Vendor Usage 0xc3)          411
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   413
+# 0x09, 0xd6,                    //  Usage (Vendor Usage 0xd6)          415
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   417
+# 0x09, 0xa4,                    //  Usage (Vendor Usage 0xa4)          419
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   421
+# 0x09, 0x6c,                    //  Usage (Vendor Usage 0x6c)          423
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               425
+# 0x09, 0xa6,                    //  Usage (Vendor Usage 0xa6)          427
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   429
+# 0x09, 0x66,                    //  Usage (Vendor Usage 0x66)          431
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               433
+# 0x09, 0x62,                    //  Usage (Vendor Usage 0x62)          435
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               437
+# 0x09, 0x63,                    //  Usage (Vendor Usage 0x63)          439
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               441
+# 0x09, 0x64,                    //  Usage (Vendor Usage 0x64)          443
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               445
+# 0x09, 0x65,                    //  Usage (Vendor Usage 0x65)          447
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               449
+# 0x09, 0x73,                    //  Usage (Vendor Usage 0x73)          451
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               453
+# 0x09, 0xf9,                    //  Usage (Vendor Usage 0xf9)          455
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   457
+# 0x09, 0xf8,                    //  Usage (Vendor Usage 0xf8)          459
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   461
+# 0x09, 0x5f,                    //  Usage (Vendor Usage 0x5f)          463
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   465
+# 0x09, 0xc1,                    //  Usage (Vendor Usage 0xc1)          467
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   469
+# 0x09, 0x2e,                    //  Usage (Vendor Usage 0x2e)          471
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   473
+# 0x09, 0x5e,                    //  Usage (Vendor Usage 0x5e)          475
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   477
+# 0x09, 0x6e,                    //  Usage (Vendor Usage 0x6e)          479
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   481
+# 0x09, 0x32,                    //  Usage (Vendor Usage 0x32)          483
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   485
+# 0x09, 0x34,                    //  Usage (Vendor Usage 0x34)          487
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   489
+# 0x09, 0x6d,                    //  Usage (Vendor Usage 0x6d)          491
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   493
+# 0x09, 0xad,                    //  Usage (Vendor Usage 0xad)          495
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   497
+# 0x09, 0xc6,                    //  Usage (Vendor Usage 0xc6)          499
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   501
+# 0x09, 0xc7,                    //  Usage (Vendor Usage 0xc7)          503
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   505
+# 0x09, 0xcc,                    //  Usage (Vendor Usage 0xcc)          507
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   509
+# 0x09, 0x56,                    //  Usage (Vendor Usage 0x56)          511
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   513
+# 0x09, 0x57,                    //  Usage (Vendor Usage 0x57)          515
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   517
+# 0x09, 0x68,                    //  Usage (Vendor Usage 0x68)          519
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   521
+# 0x09, 0x69,                    //  Usage (Vendor Usage 0x69)          523
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   525
+# 0x09, 0x4e,                    //  Usage (Vendor Usage 0x4e)          527
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   529
+# 0x09, 0x4f,                    //  Usage (Vendor Usage 0x4f)          531
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   533
+# 0x09, 0x39,                    //  Usage (Vendor Usage 0x39)          535
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   537
+# 0x09, 0x27,                    //  Usage (Vendor Usage 0x27)          539
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   541
+# 0x09, 0x2b,                    //  Usage (Vendor Usage 0x2b)          543
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   545
+# 0x09, 0xed,                    //  Usage (Vendor Usage 0xed)          547
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   549
+# 0x09, 0xec,                    //  Usage (Vendor Usage 0xec)          551
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   553
+# 0x09, 0xc5,                    //  Usage (Vendor Usage 0xc5)          555
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   557
+# 0x09, 0xaa,                    //  Usage (Vendor Usage 0xaa)          559
+# 0x81, 0x2e,                    //  Input (Data,Var,Rel,Wrap,NoPref)   561
+# 0x75, 0x07,                    //  Report Size (7)                    563
+# 0x81, 0x01,                    //  Input (Cnst,Arr,Abs)               565
+# 0x85, 0x07,                    //  Report ID (7)                      567
+# 0x16, 0x00, 0x80,              //  Logical Minimum (-32768)           569
+# 0x26, 0xff, 0x7f,              //  Logical Maximum (32767)            572
+# 0x75, 0x10,                    //  Report Size (16)                   575
+# 0x09, 0x8c,                    //  Usage (Vendor Usage 0x8c)          577
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        579
+
+# 0x85, 0x0e,                    //  Report ID (14)                     581
+# 0x09, 0x84,                    //  Usage (Vendor Usage 0x84)          583
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        585
+# 0x09, 0x8b,                    //  Usage (Vendor Usage 0x8b)          587
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        589
+# 0x09, 0x85,                    //  Usage (Vendor Usage 0x85)          591
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        593
+# 0x09, 0x8e,                    //  Usage (Vendor Usage 0x8e)          595
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        597
+# 0x09, 0x8d,                    //  Usage (Vendor Usage 0x8d)          599
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        601
+# 0x09, 0xa3,                    //  Usage (Vendor Usage 0xa3)          603
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        605
+# 0x09, 0x91,                    //  Usage (Vendor Usage 0x91)          607
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        609
+# 0x09, 0x92,                    //  Usage (Vendor Usage 0x92)          611
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        613
+# 0x09, 0x86,                    //  Usage (Vendor Usage 0x86)          615
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        617
+# 0x09, 0xab,                    //  Usage (Vendor Usage 0xab)          619
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        621
+# 0x09, 0x71,                    //  Usage (Vendor Usage 0x71)          623
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        625
+# 0x09, 0x74,                    //  Usage (Vendor Usage 0x74)          627
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        629
+# 0x09, 0x49,                    //  Usage (Vendor Usage 0x49)          631
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        633
+# 0x15, 0x80,                    //  Logical Minimum (-128)             635
+# 0x25, 0x7f,                    //  Logical Maximum (127)              637
+# 0x75, 0x08,                    //  Report Size (8)                    639
+# 0x09, 0xb4,                    //  Usage (Vendor Usage 0xb4)          641
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        643
+# 0x16, 0x00, 0x80,              //  Logical Minimum (-32768)           645
+# 0x26, 0xff, 0x7f,              //  Logical Maximum (32767)            648
+# 0x75, 0x10,                    //  Report Size (16)                   651
+# 0x09, 0xb0,                    //  Usage (Vendor Usage 0xb0)          653
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        655
+
+# 0x85, 0xde,                    //  Report ID (222)                    657
+# 0x15, 0x80,                    //  Logical Minimum (-128)             659
+# 0x25, 0x7f,                    //  Logical Maximum (127)              661
+# 0x75, 0x08,                    //  Report Size (8)                    663
+# 0x09, 0xbe,                    //  Usage (Vendor Usage 0xbe)          665
+# 0x95, 0x3e,                    //  Report Count (62)                  667
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       669
+# 0x85, 0x03,                    //  Report ID (3)                      671
+# 0x09, 0x30,                    //  Usage (Vendor Usage 0x30)          673
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       675
+# 0x85, 0x51,                    //  Report ID (81)                     677
+# 0x17, 0x00, 0x00, 0x00, 0x80,  //  Logical Minimum (-2147483648)      679
+# 0x27, 0xff, 0xff, 0xff, 0x7f,  //  Logical Maximum (2147483647)       684
+# 0x75, 0x20,                    //  Report Size (32)                   689
+# 0x09, 0x31,                    //  Usage (Vendor Usage 0x31)          691
+# 0x95, 0x01,                    //  Report Count (1)                   693
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       695
+
+# 0x85, 0x0f,                    //  Report ID (15)                     697
+# 0x15, 0x80,                    //  Logical Minimum (-128)             699
+# 0x25, 0x7f,                    //  Logical Maximum (127)              701
+# 0x75, 0x08,                    //  Report Size (8)                    703
+# 0x09, 0x8f,                    //  Usage (Vendor Usage 0x8f)          705
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  707
+# 0x15, 0x00,                    //  Logical Minimum (0)                709
+# 0x25, 0x01,                    //  Logical Maximum (1)                711
+# 0x75, 0x01,                    //  Report Size (1)                    713
+# 0x09, 0xcf,                    //  Usage (Vendor Usage 0xcf)          715
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  717
+# 0x09, 0xd0,                    //  Usage (Vendor Usage 0xd0)          719
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  721
+# 0x15, 0xfe,                    //  Logical Minimum (-2)               723
+# 0x75, 0x02,                    //  Report Size (2)                    725
+# 0x09, 0xe0,                    //  Usage (Vendor Usage 0xe0)          727
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  729
+# 0x09, 0xe2,                    //  Usage (Vendor Usage 0xe2)          731
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  733
+# 0x09, 0xa2,                    //  Usage (Vendor Usage 0xa2)          735
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  737
+# 0x09, 0x54,                    //  Usage (Vendor Usage 0x54)          739
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  741
+# 0x09, 0x50,                    //  Usage (Vendor Usage 0x50)          743
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  745
+# 0x09, 0x52,                    //  Usage (Vendor Usage 0x52)          747
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  749
+# 0x09, 0x77,                    //  Usage (Vendor Usage 0x77)          751
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  753
+# 0x09, 0x22,                    //  Usage (Vendor Usage 0x22)          755
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  757
+# 0x09, 0x26,                    //  Usage (Vendor Usage 0x26)          759
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  761
+# 0x09, 0x24,                    //  Usage (Vendor Usage 0x24)          763
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  765
+# 0x09, 0x7f,                    //  Usage (Vendor Usage 0x7f)          767
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  769
+# 0x15, 0x00,                    //  Logical Minimum (0)                771
+# 0x25, 0x05,                    //  Logical Maximum (5)                773
+# 0x75, 0x03,                    //  Report Size (3)                    775
+# 0x09, 0xa5,                    //  Usage (Vendor Usage 0xa5)          777
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  779
+# 0x25, 0x03,                    //  Logical Maximum (3)                781
+# 0x75, 0x02,                    //  Report Size (2)                    783
+# 0x09, 0xb5,                    //  Usage (Vendor Usage 0xb5)          785
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  787
+# 0x15, 0xfe,                    //  Logical Minimum (-2)               789
+# 0x25, 0x01,                    //  Logical Maximum (1)                791
+# 0x09, 0xf2,                    //  Usage (Vendor Usage 0xf2)          793
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  795
+# 0x15, 0x00,                    //  Logical Minimum (0)                797
+# 0x75, 0x01,                    //  Report Size (1)                    799
+# 0x09, 0x3f,                    //  Usage (Vendor Usage 0x3f)          801
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      803
+# 0x09, 0x09,                    //  Usage (Vendor Usage 0x09)          805
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  807
+# 0x09, 0x17,                    //  Usage (Vendor Usage 0x17)          809
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  811
+# 0x09, 0x18,                    //  Usage (Vendor Usage 0x18)          813
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  815
+# 0x09, 0x1e,                    //  Usage (Vendor Usage 0x1e)          817
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  819
+# 0x09, 0x20,                    //  Usage (Vendor Usage 0x20)          821
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  823
+# 0x09, 0x2a,                    //  Usage (Vendor Usage 0x2a)          825
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  827
+# 0x09, 0xf9,                    //  Usage (Vendor Usage 0xf9)          829
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  831
+# 0x09, 0xf8,                    //  Usage (Vendor Usage 0xf8)          833
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  835
+# 0x15, 0xfc,                    //  Logical Minimum (-4)               837
+# 0x25, 0x03,                    //  Logical Maximum (3)                839
+# 0x75, 0x03,                    //  Report Size (3)                    841
+# 0x09, 0x80,                    //  Usage (Vendor Usage 0x80)          843
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  845
+# 0x15, 0x00,                    //  Logical Minimum (0)                847
+# 0x25, 0x01,                    //  Logical Maximum (1)                849
+# 0x75, 0x01,                    //  Report Size (1)                    851
+# 0x09, 0xd6,                    //  Usage (Vendor Usage 0xd6)          853
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  855
+# 0x15, 0xfc,                    //  Logical Minimum (-4)               857
+# 0x25, 0x03,                    //  Logical Maximum (3)                859
+# 0x75, 0x03,                    //  Report Size (3)                    861
+# 0x09, 0x81,                    //  Usage (Vendor Usage 0x81)          863
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  865
+# 0x15, 0x00,                    //  Logical Minimum (0)                867
+# 0x25, 0x01,                    //  Logical Maximum (1)                869
+# 0x75, 0x01,                    //  Report Size (1)                    871
+# 0x09, 0xa4,                    //  Usage (Vendor Usage 0xa4)          873
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  875
+# 0x15, 0xfe,                    //  Logical Minimum (-2)               877
+# 0x75, 0x02,                    //  Report Size (2)                    879
+# 0x09, 0xc3,                    //  Usage (Vendor Usage 0xc3)          881
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  883
+# 0x15, 0x00,                    //  Logical Minimum (0)                885
+# 0x25, 0x03,                    //  Logical Maximum (3)                887
+# 0x09, 0xa6,                    //  Usage (Vendor Usage 0xa6)          889
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  891
+# 0x25, 0x01,                    //  Logical Maximum (1)                893
+# 0x75, 0x01,                    //  Report Size (1)                    895
+# 0x09, 0xcc,                    //  Usage (Vendor Usage 0xcc)          897
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  899
+# 0x09, 0xcd,                    //  Usage (Vendor Usage 0xcd)          901
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  903
+# 0x09, 0xc8,                    //  Usage (Vendor Usage 0xc8)          905
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  907
+# 0x09, 0x4c,                    //  Usage (Vendor Usage 0x4c)          909
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  911
+# 0x15, 0xfe,                    //  Logical Minimum (-2)               913
+# 0x75, 0x02,                    //  Report Size (2)                    915
+# 0x09, 0x32,                    //  Usage (Vendor Usage 0x32)          917
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  919
+# 0x09, 0xcb,                    //  Usage (Vendor Usage 0xcb)          921
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  923
+# 0x15, 0x00,                    //  Logical Minimum (0)                925
+# 0x75, 0x01,                    //  Report Size (1)                    927
+# 0x09, 0x34,                    //  Usage (Vendor Usage 0x34)          929
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  931
+# 0x09, 0xc6,                    //  Usage (Vendor Usage 0xc6)          933
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  935
+# 0x09, 0xc7,                    //  Usage (Vendor Usage 0xc7)          937
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  939
+# 0x09, 0xe1,                    //  Usage (Vendor Usage 0xe1)          941
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  943
+# 0x15, 0x80,                    //  Logical Minimum (-128)             945
+# 0x25, 0x7f,                    //  Logical Maximum (127)              947
+# 0x75, 0x08,                    //  Report Size (8)                    949
+# 0x09, 0xc1,                    //  Usage (Vendor Usage 0xc1)          951
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  953
+# 0x15, 0xfe,                    //  Logical Minimum (-2)               955
+# 0x25, 0x01,                    //  Logical Maximum (1)                957
+# 0x75, 0x02,                    //  Report Size (2)                    959
+# 0x09, 0x91,                    //  Usage (Vendor Usage 0x91)          961
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  963
+# 0x09, 0x92,                    //  Usage (Vendor Usage 0x92)          965
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  967
+# 0x09, 0x93,                    //  Usage (Vendor Usage 0x93)          969
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  971
+# 0x09, 0x94,                    //  Usage (Vendor Usage 0x94)          973
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  975
+# 0x09, 0x99,                    //  Usage (Vendor Usage 0x99)          977
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  979
+# 0x15, 0xfc,                    //  Logical Minimum (-4)               981
+# 0x25, 0x03,                    //  Logical Maximum (3)                983
+# 0x75, 0x03,                    //  Report Size (3)                    985
+# 0x09, 0xe3,                    //  Usage (Vendor Usage 0xe3)          987
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  989
+# 0x09, 0xe4,                    //  Usage (Vendor Usage 0xe4)          991
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  993
+# 0x09, 0xe5,                    //  Usage (Vendor Usage 0xe5)          995
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  997
+# 0x15, 0x00,                    //  Logical Minimum (0)                999
+# 0x25, 0x01,                    //  Logical Maximum (1)                1001
+# 0x75, 0x01,                    //  Report Size (1)                    1003
+# 0x09, 0xec,                    //  Usage (Vendor Usage 0xec)          1005
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1007
+# 0x09, 0xc5,                    //  Usage (Vendor Usage 0xc5)          1009
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1011
+# 0xb1, 0x01,                    //  Feature (Cnst,Arr,Abs)             1013
+# 0x09, 0x5d,                    //  Usage (Vendor Usage 0x5d)          1015
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1017
+# 0x09, 0x5c,                    //  Usage (Vendor Usage 0x5c)          1019
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1021
+# 0x15, 0xfc,                    //  Logical Minimum (-4)               1023
+# 0x25, 0x03,                    //  Logical Maximum (3)                1025
+# 0x75, 0x03,                    //  Report Size (3)                    1027
+# 0x09, 0x58,                    //  Usage (Vendor Usage 0x58)          1029
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1031
+# 0x09, 0x59,                    //  Usage (Vendor Usage 0x59)          1033
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1035
+# 0x09, 0x5a,                    //  Usage (Vendor Usage 0x5a)          1037
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1039
+# 0x09, 0x5b,                    //  Usage (Vendor Usage 0x5b)          1041
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1043
+# 0x15, 0x00,                    //  Logical Minimum (0)                1045
+# 0x25, 0x07,                    //  Logical Maximum (7)                1047
+# 0x75, 0x04,                    //  Report Size (4)                    1049
+# 0x09, 0x5e,                    //  Usage (Vendor Usage 0x5e)          1051
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1053
+# 0x09, 0x53,                    //  Usage (Vendor Usage 0x53)          1055
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1057
+# 0x25, 0x01,                    //  Logical Maximum (1)                1059
+# 0x75, 0x01,                    //  Report Size (1)                    1061
+# 0x09, 0x5f,                    //  Usage (Vendor Usage 0x5f)          1063
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1065
+# 0x25, 0x03,                    //  Logical Maximum (3)                1067
+# 0x75, 0x02,                    //  Report Size (2)                    1069
+# 0x09, 0x9f,                    //  Usage (Vendor Usage 0x9f)          1071
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1073
+# 0x25, 0x01,                    //  Logical Maximum (1)                1075
+# 0x75, 0x01,                    //  Report Size (1)                    1077
+# 0x09, 0x56,                    //  Usage (Vendor Usage 0x56)          1079
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1081
+# 0x09, 0x6e,                    //  Usage (Vendor Usage 0x6e)          1083
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1085
+# 0x09, 0x6d,                    //  Usage (Vendor Usage 0x6d)          1087
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1089
+# 0x09, 0x57,                    //  Usage (Vendor Usage 0x57)          1091
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1093
+# 0x09, 0x68,                    //  Usage (Vendor Usage 0x68)          1095
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1097
+# 0x09, 0x69,                    //  Usage (Vendor Usage 0x69)          1099
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1101
+# 0x09, 0x4d,                    //  Usage (Vendor Usage 0x4d)          1103
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1105
+# 0x09, 0xef,                    //  Usage (Vendor Usage 0xef)          1107
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1109
+# 0x09, 0xed,                    //  Usage (Vendor Usage 0xed)          1111
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1113
+# 0x15, 0x01,                    //  Logical Minimum (1)                1115
+# 0x25, 0x02,                    //  Logical Maximum (2)                1117
+# 0x75, 0x02,                    //  Report Size (2)                    1119
+# 0x09, 0x4e,                    //  Usage (Vendor Usage 0x4e)          1121
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1123
+# 0x25, 0x1f,                    //  Logical Maximum (31)               1125
+# 0x75, 0x05,                    //  Report Size (5)                    1127
+# 0x09, 0x4f,                    //  Usage (Vendor Usage 0x4f)          1129
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1131
+# 0x15, 0x00,                    //  Logical Minimum (0)                1133
+# 0x25, 0x01,                    //  Logical Maximum (1)                1135
+# 0x75, 0x01,                    //  Report Size (1)                    1137
+# 0x09, 0x37,                    //  Usage (Vendor Usage 0x37)          1139
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1141
+# 0x15, 0x80,                    //  Logical Minimum (-128)             1143
+# 0x25, 0x7f,                    //  Logical Maximum (127)              1145
+# 0x75, 0x08,                    //  Report Size (8)                    1147
+# 0x09, 0xa1,                    //  Usage (Vendor Usage 0xa1)          1149
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1151
+# 0x09, 0xaa,                    //  Usage (Vendor Usage 0xaa)          1153
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1155
+# 0x15, 0x00,                    //  Logical Minimum (0)                1157
+# 0x25, 0x01,                    //  Logical Maximum (1)                1159
+# 0x75, 0x01,                    //  Report Size (1)                    1161
+# 0x09, 0x39,                    //  Usage (Vendor Usage 0x39)          1163
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1165
+# 0x09, 0x29,                    //  Usage (Vendor Usage 0x29)          1167
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1169
+# 0x09, 0x2b,                    //  Usage (Vendor Usage 0x2b)          1171
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1173
+# 0x09, 0x2c,                    //  Usage (Vendor Usage 0x2c)          1175
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1177
+# 0x09, 0x3a,                    //  Usage (Vendor Usage 0x3a)          1179
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1181
+# 0x09, 0x27,                    //  Usage (Vendor Usage 0x27)          1183
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1185
+# 0x09, 0x28,                    //  Usage (Vendor Usage 0x28)          1187
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1189
+# 0xb1, 0x01,                    //  Feature (Cnst,Arr,Abs)             1191
+# 0x16, 0x00, 0x80,              //  Logical Minimum (-32768)           1193
+# 0x26, 0xff, 0x7f,              //  Logical Maximum (32767)            1196
+# 0x75, 0x10,                    //  Report Size (16)                   1199
+# 0x09, 0x2d,                    //  Usage (Vendor Usage 0x2d)          1201
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1203
+# 0x09, 0x2e,                    //  Usage (Vendor Usage 0x2e)          1205
+# 0xb1, 0xa3,                    //  Feature (Cnst,Var,Abs,NoPref,Vol)  1207
+# 0x15, 0x80,                    //  Logical Minimum (-128)             1209
+# 0x25, 0x7f,                    //  Logical Maximum (127)              1211
+# 0x75, 0x08,                    //  Report Size (8)                    1213
+# 0x09, 0xd4,                    //  Usage (Vendor Usage 0xd4)          1215
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1217
+# 0x09, 0xd5,                    //  Usage (Vendor Usage 0xd5)          1219
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1221
+# 0x09, 0xd7,                    //  Usage (Vendor Usage 0xd7)          1223
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1225
+# 0x09, 0xd8,                    //  Usage (Vendor Usage 0xd8)          1227
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1229
+# 0x09, 0xce,                    //  Usage (Vendor Usage 0xce)          1231
+# 0xb1, 0x23,                    //  Feature (Cnst,Var,Abs,NoPref)      1233
+
+# 0x85, 0x0a,                    //  Report ID (10)                     1235
+# 0x15, 0x00,                    //  Logical Minimum (0)                1237
+# 0x25, 0x01,                    //  Logical Maximum (1)                1239
+# 0x75, 0x01,                    //  Report Size (1)                    1241
+# 0x09, 0x7f,                    //  Usage (Vendor Usage 0x7f)          1243
+# 0x91, 0x06,                    //  Output (Data,Var,Rel)              1245
+# 0x09, 0x9e,                    //  Usage (Vendor Usage 0x9e)          1247
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1249
+# 0x09, 0xdc,                    //  Usage (Vendor Usage 0xdc)          1251
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1253
+# 0x09, 0xd3,                    //  Usage (Vendor Usage 0xd3)          1255
+# 0x91, 0x06,                    //  Output (Data,Var,Rel)              1257
+# 0x09, 0x6d,                    //  Usage (Vendor Usage 0x6d)          1259
+# 0x91, 0x06,                    //  Output (Data,Var,Rel)              1261
+# 0x75, 0x03,                    //  Report Size (3)                    1263
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              1265
+# 0x15, 0x80,                    //  Logical Minimum (-128)             1267
+# 0x25, 0x7f,                    //  Logical Maximum (127)              1269
+# 0x75, 0x08,                    //  Report Size (8)                    1271
+# 0x09, 0xaa,                    //  Usage (Vendor Usage 0xaa)          1273
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1275
+# 0x85, 0x0d,                    //  Report ID (13)                     1277
+# 0x15, 0xfe,                    //  Logical Minimum (-2)               1279
+# 0x25, 0x01,                    //  Logical Maximum (1)                1281
+# 0x75, 0x02,                    //  Report Size (2)                    1283
+# 0x09, 0x8f,                    //  Usage (Vendor Usage 0x8f)          1285
+# 0x91, 0x46,                    //  Output (Data,Var,Rel,Null)         1287
+# 0x15, 0x01,                    //  Logical Minimum (1)                1289
+# 0x25, 0x02,                    //  Logical Maximum (2)                1291
+# 0x09, 0xe0,                    //  Usage (Vendor Usage 0xe0)          1293
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1295
+# 0x09, 0xe2,                    //  Usage (Vendor Usage 0xe2)          1297
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1299
+# 0x09, 0xa2,                    //  Usage (Vendor Usage 0xa2)          1301
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1303
+# 0x09, 0x54,                    //  Usage (Vendor Usage 0x54)          1305
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1307
+# 0x09, 0x50,                    //  Usage (Vendor Usage 0x50)          1309
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1311
+# 0x09, 0x52,                    //  Usage (Vendor Usage 0x52)          1313
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1315
+# 0x09, 0xb5,                    //  Usage (Vendor Usage 0xb5)          1317
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1319
+# 0x09, 0x22,                    //  Usage (Vendor Usage 0x22)          1321
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1323
+# 0x09, 0x26,                    //  Usage (Vendor Usage 0x26)          1325
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1327
+# 0x09, 0x24,                    //  Usage (Vendor Usage 0x24)          1329
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1331
+# 0x09, 0xd2,                    //  Usage (Vendor Usage 0xd2)          1333
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1335
+# 0x09, 0xc3,                    //  Usage (Vendor Usage 0xc3)          1337
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1339
+# 0x09, 0xcb,                    //  Usage (Vendor Usage 0xcb)          1341
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1343
+# 0x09, 0x77,                    //  Usage (Vendor Usage 0x77)          1345
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1347
+# 0x09, 0xa4,                    //  Usage (Vendor Usage 0xa4)          1349
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1351
+# 0x25, 0x03,                    //  Logical Maximum (3)                1353
+# 0x09, 0x91,                    //  Usage (Vendor Usage 0x91)          1355
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1357
+# 0x09, 0x92,                    //  Usage (Vendor Usage 0x92)          1359
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1361
+# 0x09, 0x93,                    //  Usage (Vendor Usage 0x93)          1363
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1365
+# 0x09, 0x94,                    //  Usage (Vendor Usage 0x94)          1367
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1369
+# 0x09, 0x99,                    //  Usage (Vendor Usage 0x99)          1371
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1373
+# 0x25, 0x04,                    //  Logical Maximum (4)                1375
+# 0x75, 0x03,                    //  Report Size (3)                    1377
+# 0x09, 0xe3,                    //  Usage (Vendor Usage 0xe3)          1379
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1381
+# 0x09, 0xe4,                    //  Usage (Vendor Usage 0xe4)          1383
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1385
+# 0x09, 0xe5,                    //  Usage (Vendor Usage 0xe5)          1387
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1389
+# 0x15, 0x00,                    //  Logical Minimum (0)                1391
+# 0x25, 0x01,                    //  Logical Maximum (1)                1393
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              1395
+# 0x15, 0x01,                    //  Logical Minimum (1)                1397
+# 0x25, 0x03,                    //  Logical Maximum (3)                1399
+# 0x75, 0x02,                    //  Report Size (2)                    1401
+# 0x09, 0xa6,                    //  Usage (Vendor Usage 0xa6)          1403
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1405
+# 0x25, 0x04,                    //  Logical Maximum (4)                1407
+# 0x75, 0x03,                    //  Report Size (3)                    1409
+# 0x09, 0x58,                    //  Usage (Vendor Usage 0x58)          1411
+# 0x91, 0x46,                    //  Output (Data,Var,Rel,Null)         1413
+# 0x09, 0x59,                    //  Usage (Vendor Usage 0x59)          1415
+# 0x91, 0x46,                    //  Output (Data,Var,Rel,Null)         1417
+# 0x09, 0x5a,                    //  Usage (Vendor Usage 0x5a)          1419
+# 0x91, 0x46,                    //  Output (Data,Var,Rel,Null)         1421
+# 0x09, 0x5b,                    //  Usage (Vendor Usage 0x5b)          1423
+# 0x91, 0x46,                    //  Output (Data,Var,Rel,Null)         1425
+# 0x25, 0x07,                    //  Logical Maximum (7)                1427
+# 0x75, 0x04,                    //  Report Size (4)                    1429
+# 0x09, 0x5e,                    //  Usage (Vendor Usage 0x5e)          1431
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1433
+# 0x25, 0x02,                    //  Logical Maximum (2)                1435
+# 0x75, 0x02,                    //  Report Size (2)                    1437
+# 0x09, 0xcc,                    //  Usage (Vendor Usage 0xcc)          1439
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1441
+# 0x09, 0xcd,                    //  Usage (Vendor Usage 0xcd)          1443
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1445
+# 0x09, 0xc8,                    //  Usage (Vendor Usage 0xc8)          1447
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1449
+# 0x15, 0x00,                    //  Logical Minimum (0)                1451
+# 0x25, 0x01,                    //  Logical Maximum (1)                1453
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              1455
+# 0x15, 0x01,                    //  Logical Minimum (1)                1457
+# 0x25, 0x07,                    //  Logical Maximum (7)                1459
+# 0x75, 0x04,                    //  Report Size (4)                    1461
+# 0x09, 0x53,                    //  Usage (Vendor Usage 0x53)          1463
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1465
+# 0x25, 0x03,                    //  Logical Maximum (3)                1467
+# 0x75, 0x02,                    //  Report Size (2)                    1469
+# 0x09, 0x5f,                    //  Usage (Vendor Usage 0x5f)          1471
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1473
+# 0x09, 0x68,                    //  Usage (Vendor Usage 0x68)          1475
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1477
+# 0x25, 0x02,                    //  Logical Maximum (2)                1479
+# 0x09, 0xe1,                    //  Usage (Vendor Usage 0xe1)          1481
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1483
+# 0x25, 0x03,                    //  Logical Maximum (3)                1485
+# 0x09, 0x9f,                    //  Usage (Vendor Usage 0x9f)          1487
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1489
+# 0x09, 0x56,                    //  Usage (Vendor Usage 0x56)          1491
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1493
+# 0x09, 0x57,                    //  Usage (Vendor Usage 0x57)          1495
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1497
+# 0x09, 0x69,                    //  Usage (Vendor Usage 0x69)          1499
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1501
+# 0x15, 0x00,                    //  Logical Minimum (0)                1503
+# 0x25, 0x01,                    //  Logical Maximum (1)                1505
+# 0x75, 0x01,                    //  Report Size (1)                    1507
+# 0x09, 0xf2,                    //  Usage (Vendor Usage 0xf2)          1509
+# 0x91, 0x06,                    //  Output (Data,Var,Rel)              1511
+# 0x09, 0x7e,                    //  Usage (Vendor Usage 0x7e)          1513
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1515
+# 0x15, 0x01,                    //  Logical Minimum (1)                1517
+# 0x25, 0x02,                    //  Logical Maximum (2)                1519
+# 0x75, 0x02,                    //  Report Size (2)                    1521
+# 0x09, 0x27,                    //  Usage (Vendor Usage 0x27)          1523
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1525
+# 0x09, 0xed,                    //  Usage (Vendor Usage 0xed)          1527
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1529
+# 0x09, 0xec,                    //  Usage (Vendor Usage 0xec)          1531
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1533
+# 0x09, 0xc5,                    //  Usage (Vendor Usage 0xc5)          1535
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1537
+# 0x15, 0x00,                    //  Logical Minimum (0)                1539
+# 0x25, 0x01,                    //  Logical Maximum (1)                1541
+# 0x75, 0x04,                    //  Report Size (4)                    1543
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              1545
+# 0x15, 0x01,                    //  Logical Minimum (1)                1547
+# 0x25, 0x02,                    //  Logical Maximum (2)                1549
+# 0x75, 0x02,                    //  Report Size (2)                    1551
+# 0x09, 0x46,                    //  Usage (Vendor Usage 0x46)          1553
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1555
+# 0x09, 0x47,                    //  Usage (Vendor Usage 0x47)          1557
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1559
+# 0x09, 0x48,                    //  Usage (Vendor Usage 0x48)          1561
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1563
+# 0x09, 0x3a,                    //  Usage (Vendor Usage 0x3a)          1565
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1567
+# 0x09, 0x4e,                    //  Usage (Vendor Usage 0x4e)          1569
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1571
+# 0x25, 0x1f,                    //  Logical Maximum (31)               1573
+# 0x75, 0x05,                    //  Report Size (5)                    1575
+# 0x09, 0x4f,                    //  Usage (Vendor Usage 0x4f)          1577
+# 0x91, 0x62,                    //  Output (Data,Var,Abs,NoPref,Null)  1579
+# 0x15, 0x00,                    //  Logical Minimum (0)                1581
+# 0x25, 0x01,                    //  Logical Maximum (1)                1583
+# 0x75, 0x01,                    //  Report Size (1)                    1585
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              1587
+# 0xc0,                          // End Collection                      1589
+
+# 0x06, 0xa0, 0xff,              // Usage Page (Vendor Usage Page 0xffa0) 1590
+# 0x09, 0x03,                    // Usage (Vendor Usage 0x03)           1593
+# 0xa1, 0x01,                    // Collection (Application)            1595
+# 0x85, 0x04,                    //  Report ID (4)                      1597
+# 0x09, 0xa1,                    //  Usage (Vendor Usage 0xa1)          1599
+# 0x81, 0x22,                    //  Input (Data,Var,Abs,NoPref)        1601
+# 0x09, 0xb1,                    //  Usage (Vendor Usage 0xb1)          1603
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               1605
+# 0x09, 0xb2,                    //  Usage (Vendor Usage 0xb2)          1607
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               1609
+# 0x09, 0xb3,                    //  Usage (Vendor Usage 0xb3)          1611
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               1613
+# 0x09, 0xb5,                    //  Usage (Vendor Usage 0xb5)          1615
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               1617
+# 0x09, 0x9c,                    //  Usage (Vendor Usage 0x9c)          1619
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               1621
+# 0x09, 0xb7,                    //  Usage (Vendor Usage 0xb7)          1623
+# 0x81, 0x06,                    //  Input (Data,Var,Rel)               1625
+# 0x81, 0x01,                    //  Input (Cnst,Arr,Abs)               1627
+# 0x85, 0x01,                    //  Report ID (1)                      1629
+# 0x09, 0xa1,                    //  Usage (Vendor Usage 0xa1)          1631
+# 0xb1, 0xa2,                    //  Feature (Data,Var,Abs,NoPref,Vol)  1633
+# 0x09, 0xb5,                    //  Usage (Vendor Usage 0xb5)          1635
+# 0xb1, 0xa2,                    //  Feature (Data,Var,Abs,NoPref,Vol)  1637
+# 0x75, 0x06,                    //  Report Size (6)                    1639
+# 0xb1, 0x01,                    //  Feature (Cnst,Arr,Abs)             1641
+# 0x85, 0x1a,                    //  Report ID (26)                     1643
+# 0x75, 0x01,                    //  Report Size (1)                    1645
+# 0x09, 0x9e,                    //  Usage (Vendor Usage 0x9e)          1647
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1649
+# 0x09, 0xa1,                    //  Usage (Vendor Usage 0xa1)          1651
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1653
+# 0x75, 0x04,                    //  Report Size (4)                    1655
+# 0x91, 0x01,                    //  Output (Cnst,Arr,Abs)              1657
+# 0x75, 0x01,                    //  Report Size (1)                    1659
+# 0x09, 0x8d,                    //  Usage (Vendor Usage 0x8d)          1661
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1663
+# 0x09, 0x8f,                    //  Usage (Vendor Usage 0x8f)          1665
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1667
+# 0xc0,                          // End Collection                      1669
+# 0x06, 0x58, 0xff,              // Usage Page (Vendor Usage Page 0xff58) 1670
+# 0x09, 0x05,                    // Usage (Vendor Usage 0x05)           1673
+# 0xa1, 0x01,                    // Collection (Application)            1675
+# 0x85, 0x58,                    //  Report ID (88)                     1677
+# 0x15, 0x80,                    //  Logical Minimum (-128)             1679
+# 0x25, 0x7f,                    //  Logical Maximum (127)              1681
+# 0x75, 0x08,                    //  Report Size (8)                    1683
+# 0x09, 0x01,                    //  Usage (Vendor Usage 0x01)          1685
+# 0x95, 0x3e,                    //  Report Count (62)                  1687
+# 0x81, 0x23,                    //  Input (Cnst,Var,Abs,NoPref)        1689
+# 0x85, 0x58,                    //  Report ID (88)                     1691
+# 0x09, 0x01,                    //  Usage (Vendor Usage 0x01)          1693
+# 0x91, 0x22,                    //  Output (Data,Var,Abs,NoPref)       1695
+# 0xc0,                          // End Collection                      1697
