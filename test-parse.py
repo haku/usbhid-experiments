@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 
 import hid_parser
+import sys
 
 desc_raw = (
   b'\x05\x0c\t\x01\xa1\x01\x85\x0c\x15\x00%\x01u\x01\t\xe9\x95\x01\x81\x02\t\xea\x81\x02\t\xb5\x81\x06u\x05\x81\x01\xc0\x06\x99\xff\t\x01\xa1\x01'
@@ -50,8 +51,22 @@ desc_raw = (
 
 desc = hid_parser.ReportDescriptor(desc_raw)
 print(f"inputs:  {sorted(desc.input_report_ids)}")
-print(f"outputs: {sorted(desc.feature_report_ids)}")
+print(f"features: {sorted(desc.feature_report_ids)}")
 
 data = b'\x0e\x009\x01\x00a8\x04\x0080\xff\xff\x06\x03\x00\x00\x15\x03\x01\xff\x00\x01\xff\xff\t\x04\x01\x00\x00'
+print(" ".join(f"{byte:02X}" for byte in data), f"({len(data)} bytes)")
+
+items = desc.get_input_items(14)
+print("\n".join([str(i) for i in items]))
+
+#for item in items:
+#  bits = hid_parser._data_bit_shift(data, item.offset, item.size)
+#  value = int.from_bytes(bits, byteorder='little')
+#  print(f"{item.usage.usage:#06x}  {value:04x}  {value:16b}  {value:>6}")
+
+#sys.exit(0)
+#import code
+#code.interact(local=locals())
+
 for usage, value in desc.parse_input_report(data).items():
   print(f'{usage} = {value}')
