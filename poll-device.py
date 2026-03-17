@@ -9,6 +9,8 @@ import traceback
 vid = 0x047f
 pid = 0xac2b
 
+prev_msgs = {}
+
 with hid.Device(vid, pid) as dev:
   desc_raw = dev.get_report_descriptor()
   print(f"desc len:{len(desc_raw)}")
@@ -28,7 +30,7 @@ with hid.Device(vid, pid) as dev:
   #  for item in descriptor.get_feature_items(fi):
   #    print(item)
 
-def myparse(items, data):
+def myparse_to_bin(items, data):
   bstr = ""
   for item in items:
     bits = hid_parser._data_bit_shift(data, item.offset, item.size)
@@ -36,7 +38,25 @@ def myparse(items, data):
     usage = item.usage.usage if hasattr(item, "usage") else 0
     #print(f"{usage:#06x}  {value:04x}  {value:16b}  {value:>6}")
     bstr += f"{value:0{item.size.bit}b} "
-  print(bstr)
+  return bstr
+
+def check_for_changes(typ, report_id, bstr):
+  prev_bstr = prev_msgs.get(f"{typ}{report_id}")
+  prev_msgs[f"{typ}{report_id}"] = bstr
+
+  if not prev_bstr:
+    print(bstr)
+    return
+
+  line = ""
+  for n in range(0, len(bstr)):
+    new = bstr[n]
+    prev = prev_bstr[n]
+    if new != prev:
+      line += f"\033[7m{new}\033[0m"
+    else:
+      line += new
+  print(line)
 
 def get_input_report(dev, report_id):
   try:
@@ -44,7 +64,8 @@ def get_input_report(dev, report_id):
     if data:
       #print(f"in {report_id:02X}:", " ".join(f"{byte:02X}" for byte in data), f"({len(data)} bytes)")
       print(f"in {report_id:02X}: ", end="")
-      myparse(descriptor.get_input_items(report_id), data[1:])
+      bstr = myparse_to_bin(descriptor.get_input_items(report_id), data[1:])
+      check_for_changes("i", report_id, bstr)
       #for usage, value in descriptor.parse_input_report(data).items():
       #  print(f'{usage} = {value}')
   except Exception as e:
@@ -57,7 +78,8 @@ def get_feature_report(dev, report_id):
     if data:
       #print(f"ft {report_id:02X}:", " ".join(f"{byte:02X}" for byte in data), f"({len(data)} bytes)")
       print(f"in {report_id:02X}: ", end="")
-      myparse(descriptor.get_feature_items(report_id), data[1:])
+      bstr = myparse_to_bin(descriptor.get_feature_items(report_id), data[1:])
+      check_for_changes("f", report_id, bstr)
       #for usage, value in descriptor.parse_feature_report(data).items():
       #  print(f'{usage} = {value}')
   except Exception as e:
